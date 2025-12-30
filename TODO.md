@@ -1,0 +1,2 @@
+- [x] Edit vite.config.ts to change server.host from "::" to "localhost"
+- [x] Run npm run dev to verify the output shows only localhost
